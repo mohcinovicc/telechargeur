@@ -1,0 +1,14 @@
+{
+  "name": "video-to-mp3-converter-saas",
+  "version": "1.0.0",
+  "description": "Modern SaaS Video to MP3 Converter built with Express, TypeScript, FFmpeg, React, Tailwind CSS, and Framer Motion.",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently --kill-others-on-fail \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
